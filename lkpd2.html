@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=>">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // lkpd 2 nomor 1//
+
+         let nama ="aurel"
+         let gaji_pokok = 5000000;
+         let tunjangan_lembur = 200000;
+         let lembur = 4;
+
+         const tunj = 0.2 * gaji_pokok;
+         const pjk = 0.15 * (gaji_pokok + tunj);
+         const total_lembur = tunj + tunjangan_lembur;
+         const gaji_bersih = gaji_pokok + total_lembur - pjk;
+
+         console.log (`nama karyawan : ${nama}`);
+         console.log (`gaji pokoknya adalah : Rp.${gaji_pokok}`);
+         console.log (`tunjangannya adalah : Rp.${tunj}`);
+         console.log (`pajaknya adalah : Rp.${pjk}`);
+         console.log (`total tunjangan setelah lembur : Rp.${total_lembur}`);
+         console.log (`gaji bersih nya adalah : Rp.${gaji_bersih}`);
+
+         if(lembur == tunjangan_lembur) {
+            console.log(`lembur dapat tunjangan : Rp.${tunjangan_lembur}`);
+         }
+         else{
+            console.log(`tidak lembur, tidak dapat tunjangan`);
+         }
+         
+
+        //lkpd 2 nomor 2//
+         /*let jam = 1;
+         let menit = 30;
+         let detik = 40;
+         const Total_detik = (jam*3600) + (menit*60) + detik;
+         console.log (`totalnya adalah : ${Total_detik}`);*/
+
+        //lkpd 2 nomor 3//
+        /*let detik = 5440
+        let jam = Math.floor(detik / 3600) // hasilnya 1,5 //
+        // hasilnya bakal di ambil yang 1 nya saja yang 5 nya engga //
+        let sisajam = detik % 3600 //sisanya jadi 1800//
+        let menit = Math.floor(sisajam / 60) // hasilnya menjadi 30 //
+        let sisadetik = sisajam % 60 // sisa nya jadi 40 //
+        console.log (`jamnya : ${jam}`)
+        console.log (`menitnya : ${menit}`)
+        console.log (`sisa detiknya : ${sisadetik}`)*/
+        
+
+    </script>
+</body>
+</html>
